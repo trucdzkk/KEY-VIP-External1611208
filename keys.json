@@ -125,6 +125,12 @@
       "days": 30,
       "device": "",
       "activated_at": 0
+    },
+    {
+      "key": "VIP-SWD5-U5KF",
+      "days": 1,
+      "device": "",
+      "activated_at": 0
     }
   ]
 }
