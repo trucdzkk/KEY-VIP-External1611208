@@ -261,13 +261,6 @@
       "devices": [],
       "max_devices": 1,
       "duration_sec": 2592000
-    },
-    {
-      "key": "IOS-CHEAT-24G8V9",
-      "duration_sec": 7200,
-      "max_devices": 10,
-      "devices": [],
-      "activated_at": 0
     }
   ]
 }
