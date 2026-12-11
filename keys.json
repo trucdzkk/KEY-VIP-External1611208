@@ -261,13 +261,6 @@
       "devices": [],
       "max_devices": 1,
       "duration_sec": 2592000
-    },
-    {
-      "key": "ditmemay-thang-ngu",
-      "duration_sec": 3600,
-      "max_devices": 1,
-      "devices": [],
-      "activated_at": 0
     }
   ]
 }
