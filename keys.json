@@ -4,8 +4,10 @@
       "key": "IOS-CHEAT-1611208",
       "duration_sec": 173491200,
       "max_devices": 2,
-      "devices": [],
-      "activated_at": 0
+      "devices": [
+        "ebb8f706836be1bf"
+      ],
+      "activated_at": 1797059511
     },
     {
       "key": "IOS-CHEAT-UAKT8W",
