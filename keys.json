@@ -397,13 +397,6 @@
       "max_devices": 10,
       "devices": [],
       "activated_at": 0
-    },
-    {
-      "key": "IOS-CHEAT-A9P77W",
-      "duration_sec": 3600,
-      "max_devices": 10,
-      "devices": [],
-      "activated_at": 0
     }
   ],
   "system_status": "ON"
