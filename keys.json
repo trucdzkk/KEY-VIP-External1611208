@@ -6,6 +6,41 @@
       "max_devices": 2,
       "devices": [],
       "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-UAKT8W",
+      "duration_sec": 86400,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-QEHUEL",
+      "duration_sec": 86400,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-N6BPG4",
+      "duration_sec": 86400,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-A55APB",
+      "duration_sec": 86400,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-URHWGX",
+      "duration_sec": 86400,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
     }
   ],
   "system_status": "ON"
