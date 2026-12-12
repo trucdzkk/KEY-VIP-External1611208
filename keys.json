@@ -1,3 +1,11 @@
 {
-  "keys": []
+  "keys": [
+    {
+      "key": "IOS-CHEAT-16112008",
+      "duration_sec": 2592000,
+      "max_devices": 1,
+      "devices": [],
+      "activated_at": 0
+    }
+  ]
 }
