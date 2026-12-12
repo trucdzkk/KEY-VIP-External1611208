@@ -13,6 +13,41 @@
       "max_devices": 1,
       "devices": [],
       "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-7ASKWN",
+      "duration_sec": 43200,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-CKJ8EE",
+      "duration_sec": 43200,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-AJLGAJ",
+      "duration_sec": 43200,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-DK8N9G",
+      "duration_sec": 43200,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-9GSDP9",
+      "duration_sec": 43200,
+      "max_devices": 10,
+      "devices": [],
+      "activated_at": 0
     }
   ]
 }
