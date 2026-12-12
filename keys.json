@@ -46,6 +46,13 @@
       "max_devices": 10,
       "devices": [],
       "activated_at": 0
+    },
+    {
+      "key": "IOS-CHEAT-9L7JRW",
+      "duration_sec": 7200,
+      "max_devices": 1,
+      "devices": [],
+      "activated_at": 0
     }
   ],
   "system_status": "ON"
