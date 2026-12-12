@@ -1,63 +1,12 @@
 {
   "keys": [
     {
-      "key": "IOS-CHEAT-16112008",
-      "duration_sec": 2592000,
-      "max_devices": 1,
-      "devices": [
-        "7fbbe81651d54cd8"
-      ],
-      "activated_at": 1797045186
-    },
-    {
-      "key": "IOS-CHEAT-16022011",
-      "duration_sec": 2592000,
+      "key": "IOS-CHEAT-1611208",
+      "duration_sec": 173491200,
       "max_devices": 1,
       "devices": [],
       "activated_at": 0
-    },
-    {
-      "key": "IOS-CHEAT-7ASKWN",
-      "duration_sec": 43200,
-      "max_devices": 10,
-      "devices": [],
-      "activated_at": 0
-    },
-    {
-      "key": "IOS-CHEAT-CKJ8EE",
-      "duration_sec": 43200,
-      "max_devices": 10,
-      "devices": [],
-      "activated_at": 0
-    },
-    {
-      "key": "IOS-CHEAT-AJLGAJ",
-      "duration_sec": 43200,
-      "max_devices": 10,
-      "devices": [],
-      "activated_at": 0
-    },
-    {
-      "key": "IOS-CHEAT-DK8N9G",
-      "duration_sec": 43200,
-      "max_devices": 10,
-      "devices": [],
-      "activated_at": 0
-    },
-    {
-      "key": "IOS-CHEAT-9GSDP9",
-      "duration_sec": 43200,
-      "max_devices": 10,
-      "devices": [
-        "7e0675b0ece95675",
-        "b9a1eb26d5664755",
-        "462db37283ed5cbb",
-        "2e7d059ff3f67644",
-        "2114706238c9f77d"
-      ],
-      "activated_at": 1797045218
-    },
- 
+    }
   ],
   "system_status": "ON"
 }
