@@ -54,13 +54,6 @@
         "ebb8f706836be1bf"
       ],
       "activated_at": 1797103450
-    },
-    {
-      "key": "IOS-CHEAT-L7TP63",
-      "duration_sec": 2592000,
-      "max_devices": 1,
-      "devices": [],
-      "activated_at": 0
     }
   ],
   "system_status": "ON"
