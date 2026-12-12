@@ -48,8 +48,10 @@
       "key": "IOS-CHEAT-9GSDP9",
       "duration_sec": 43200,
       "max_devices": 10,
-      "devices": [],
-      "activated_at": 0
+      "devices": [
+        "7e0675b0ece95675"
+      ],
+      "activated_at": 1797045218
     }
   ]
 }
